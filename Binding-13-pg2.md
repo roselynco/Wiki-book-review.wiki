@@ -1,5 +1,4 @@
 # *Binding 13*
-<img width="600" height="500"> 
 <img src="https://m.media-amazon.com/images/I/81qgQ2eFh3L.jpg" width="400" height="500"> 
 
 ### **Author**: Chloe Walsh
